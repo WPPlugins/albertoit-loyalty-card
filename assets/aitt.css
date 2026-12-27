@@ -1,0 +1,16 @@
+.aitt-card {max-width:460px;padding:28px 22px;border:1px solid #ead8c9;border-top:4px solid var(--aitt-brand,#844218);border-radius:18px;background:#fffaf4;text-align:center;color:#2d211b;box-sizing:border-box}
+.aitt-card h2 {margin:.1em 0 .4em;font-size:1.6rem}
+.aitt-balance {font-size:1.12rem;margin-bottom:16px}
+.aitt-balance-num {font-size:2.45rem;font-weight:700;color:#844218}
+.aitt-qr svg {display:block;max-width:100%;height:auto;margin:auto;border-radius:8px;box-shadow:0 2px 8px #65483320}
+.aitt-hint {max-width:34ch;margin:18px auto 12px;line-height:1.5}
+.aitt-code {font-size:.85rem;letter-spacing:.04em}
+.aitt-history,.aitt-rewards {max-width:460px;margin-top:24px}
+.aitt-history ul,.aitt-rewards ul {list-style:none;padding:0}
+.aitt-history li,.aitt-rewards li {padding:8px 0;border-bottom:1px solid #ead8c9}
+.aitt-h-date {color:#584938;margin-right:8px}
+.aitt-plus,.aitt-minus {float:right}
+.aitt-reward-form {padding:14px 16px;background:#fffaf4;border:1px solid #ead8c9;border-radius:12px;margin-top:10px}
+.aitt-reward-form p {margin:0 0 8px}
+.aitt-reward-form button {padding:9px 15px;border:0;border-radius:6px;color:#fff;background:#844218;font-weight:700;cursor:pointer}
+.aitt-reward-form button:focus-visible {outline:3px solid #1a5eaa;outline-offset:2px}

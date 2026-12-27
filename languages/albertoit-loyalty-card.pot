@@ -1,0 +1,247 @@
+# Translations template for Alberto IT Loyalty Card for WooCommerce.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Alberto IT Loyalty
+# Card for WooCommerce project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Alberto IT Loyalty Card for WooCommerce 0.3.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-14 14:11+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Add at least €20 in products, then use your discount."
+msgstr ""
+
+msgid "Adjustment"
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "Award points automatically when an online order is completed"
+msgstr ""
+
+msgid "Back to shop"
+msgstr ""
+
+msgid "Branding"
+msgstr ""
+
+msgid "Card color (hex, e.g. #B45A1B)"
+msgstr ""
+
+msgid "Credit"
+msgstr ""
+
+msgid "Credit points"
+msgstr ""
+
+msgid "Current balance"
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Enter a valid product amount and receipt number."
+msgstr ""
+
+msgid ""
+"Every 100 points unlock €5 off products. €20 minimum product subtotal, "
+"excluding shipping. No cash payout."
+msgstr ""
+
+msgid "Features"
+msgstr ""
+
+msgid "Issue reward coupons automatically at the threshold"
+msgstr ""
+
+msgid "Let staff credit points by scanning a customer QR code"
+msgstr ""
+
+msgid "Log in"
+msgstr ""
+
+msgid "Loyalty card"
+msgstr ""
+
+msgid "Loyalty card tab in the customer account (QR code, balance, rewards)"
+msgstr ""
+
+msgid "Loyalty overview"
+msgstr ""
+
+msgid "No change. Check the receipt and remaining product amount."
+msgstr ""
+
+msgid "No discount available right now."
+msgstr ""
+
+msgid "No points activity yet."
+msgstr ""
+
+msgid "No points added. Check whether this receipt is already recorded."
+msgstr ""
+
+msgid "No points yet. Points appear here after your first order."
+msgstr ""
+
+msgid "Not allowed."
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Online order"
+msgstr ""
+
+msgid "Point crediting is currently disabled in the loyalty settings."
+msgstr ""
+
+msgid "Points"
+msgstr ""
+
+msgid "Points scheme"
+msgstr ""
+
+msgid "Purchase (scanned)"
+msgstr ""
+
+msgid "Purchase amount in EUR"
+msgstr ""
+
+msgid "Receipt number (non-online purchase only)"
+msgstr ""
+
+msgid "Receipt updated."
+msgstr ""
+
+msgid "Recent activity"
+msgstr ""
+
+msgid "Recent points"
+msgstr ""
+
+msgid "Refund a scanned purchase"
+msgstr ""
+
+msgid "Refund adjustment"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Security check failed. Please try again."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid ""
+"Show this QR code when you buy in person. Online orders in your account "
+"earn points automatically."
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "This discount is no longer available."
+msgstr ""
+
+msgid "This is a shop loyalty card."
+msgstr ""
+
+msgid "This loyalty card was not found."
+msgstr ""
+
+msgid "Update points for receipt"
+msgstr ""
+
+msgid "Use discount"
+msgstr ""
+
+msgid "You do not have access to this loyalty card."
+msgstr ""
+
+msgid "Your card code"
+msgstr ""
+
+msgid "Your loyalty card"
+msgstr ""
+
+msgid "Your rewards"
+msgstr ""
+
+msgid "points"
+msgstr ""
+
+msgid "points were credited. New balance:"
+msgstr ""
+
+msgid "€5 product discount available"
+msgstr ""
+
+msgid ""
+"A loyalty reset date remains on the account to prevent older orders from "
+"recreating points. Shop orders were not changed."
+msgstr ""
+
+msgid "Alberto IT Loyalty Card"
+msgstr ""
+
+msgid "Loyalty reset date (UTC)"
+msgstr ""
+
+msgid "Order ID"
+msgstr ""
+
+msgid "Product amount"
+msgstr ""
+
+msgid "Reward number"
+msgstr ""
+
+msgid "Some loyalty data could not be removed. Please retry erasure."
+msgstr ""
+
+msgid "State"
+msgstr ""
+
+msgid "The loyalty account was busy. Please retry erasure."
+msgstr ""
+
+msgid "The loyalty reset date could not be saved. Please retry erasure."
+msgstr ""
+
+msgid ""
+"The shop can include loyalty data in a WordPress personal data export or "
+"erase loyalty points, the QR identifier and loyalty coupons, without "
+"deleting ordinary orders. For an account that remains open, the shop "
+"keeps a loyalty reset date to prevent older orders from recreating "
+"points."
+msgstr ""
+
+msgid ""
+"When the loyalty card is enabled, it links an opaque QR identifier, a "
+"points ledger and earned coupons to your shop account. It records "
+"eligible product purchase and refund values, dates and receipt or order "
+"references to calculate points and prevent duplicate credits. Loyalty "
+"data stays on the shop site; this plugin does not send it to external "
+"services."
+msgstr ""
+
